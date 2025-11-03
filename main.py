@@ -6,6 +6,7 @@ from models import Todo
 Base.metadata.create_all(bind = engine)
 app = FastAPI()
 
+
 # Dependency for DB session
 def get_db():
     db = SessionLocal()
